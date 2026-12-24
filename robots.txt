@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shiricod.github.io/sitemap.xml
